@@ -9,8 +9,6 @@ formAtv.addEventListener("submit", function(event) {
 const formInvalid = document.querySelector("#formInvalid");
 
 function createAtv(){
-    const formInputs = formAtv.querySelectorAll("input, select, textarea");
-
     const title = formAtv.querySelector("#title").value.trim();
     const subject = formAtv.querySelector("#subject").value;
     const date = formAtv.querySelector("#date").value.trim();
