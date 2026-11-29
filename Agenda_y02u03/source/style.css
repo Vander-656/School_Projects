@@ -1,17 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
     background-color: #fff8e7;
+    font-family: "Fira Sans", sans-serif;
+    min-height: 100vh;
 }
 
 header {
-    padding-top: 10px;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: #f8f5ef;
+    border-bottom: 1px solid;
+}
+
+header h1 {
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+header p {
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+header p:hover {
+    opacity: 0.7;
+}
+
+#brand {
+    display: block;
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
 }
 
 .hidden {
     display: none !important;
 }
 
-#brand {
-    display: block;
-    max-width: 140px;
-    max-height: 140px;
+#showAtv {
+    padding: 35px 6%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #f8f5ef;
+    border: 1px solid;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.upperDiv,
+.midDiv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.sideDiv {
+    border-top: 1px solid;
+    padding-top: 12px;
+    line-height: 1.5;
+}
+
+form {
+    margin: 20px auto 40px;
+    padding: 30px;
+    width: 88%;
+    max-width: 900px;
+    border-radius: 12px;
+    border: 1px solid;
+}
+
+form > div {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+form > div > div {
+    flex: 1;
+    min-width: 0;
+}
+
+form h3 {
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid;
+    border-radius: 7px;
+    background-color: #f8f5ef;
+    font: inherit;
+    outline: none;
+    transition: border 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: rgba(0, 0, 0, 0.04);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+button {
+    background-color: #2f9e41;
+    border: 1px solid;
+    border-radius: 7px;
+    padding: 13px 22px;
+    font-weight: bold;
+    color: #f8f5ef;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #5f9f49;
+}
+
+#formInvalid {
+    color: #c0392b;
+    text-align: center;
+    margin: 15px;
+}
+
+footer {
+    background-color: #2f9e41;
+    color: #f8f5ef;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+#middle {
+    text-align  : center;
 }

@@ -24,6 +24,9 @@ function createAtv(){
 
     if(deadline < today){
         formInvalid.classList.remove("hidden");
+            setTimeout(() => {
+                formInvalid.classList.add("hidden"); 
+            }, 5000);
         return;
     };
 
@@ -81,8 +84,4 @@ function showAtv(atv){
     });
 };
 
-function hideFormInvalid(){
-    formInvalid.classList.add("hidden");
-}
-
-showAtv(atv)
+showAtv(atv);
