@@ -43,9 +43,7 @@ function createAtv(){
     atv.push(data);
     localStorage.setItem("dataJSON", JSON.stringify(atv));
 
-    formInputs.forEach(element => {
-        element.value = ""
-    });
+    formAtv.reset()
 
     showAtv(atv)
 };
