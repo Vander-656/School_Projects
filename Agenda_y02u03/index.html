@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Minha Agenda Escolar - Aula 01</title>
+        <link rel="stylesheet" href="./source/style.css"> 
+    </head>
+    <body>
+        <header>
+            <div>
+                <img src="./source/image/Instituto_Federal_da_Bahia_-_Marca_Vertical_2015.svg" alt="IFBA" id="brand">
+            </div>
+            <div>
+                <h1>Agenda Escolar</h1>
+            </div>
+            <div>
+                <p>Nova atividade</p><p>Minhas atividades</p>
+            </div>
+        </header>
+            <div id="showAtv">
+                <h3>0 atividades pendentes...</h3>
+            </div>
+            <div>
+                <h3>Cadastrar nova atividade.</h3>
+                <form id="formAtv">
+                    <div>
+                        <div>
+                            <h3>Título:</h3>
+                            <input type="text" id="title" required>
+                        </div>
+                        <div>
+                            <h3>Matéria:</h3>
+                            <select id="subject" required>
+                                <option value="" disabled selected>Selecione</option>
+                                <option value="Biologia">Biologia</option>
+                                <option value="Ed. Física">Ed. Física</option>
+                                <option value="Filosofia">Filosofia</option>
+                                <option value="Física">Física</option>
+                                <option value="Geografia">Geografia</option>
+                                <option value="História">História</option>
+                                <option value="Lógica de programação">Lógica de programação</option>
+                                <option value="Matemática">Matemática</option>
+                                <option value="Manuntenção de sistemas">Manuntenção de sistemas</option>
+                                <option value="Português">Português</option>
+                                <option value="Programação WEB">Programação WEB</option>
+                                <option value="Sociologia">Sociologia</option>
+                                <option value="Química">Química</option>
+                            </select>
+                        </div>
+                        <div>       
+                            <h3>Prazo de entrega:</h3>
+                            <input type="date" id="date" required>
+                        </div>
+                    </div>
+                    <div>
+                        <div>   
+                            <h3>Prioridade:</h3>
+                            <select id="priority" required>
+                                <option value="" disabled selected>Selecione</option>
+                                <option value="Média">Média</option>
+                                <option value="Baixa">Baixa</option>
+                                <option value="Alta">Alta</option>
+                            </select>
+                        </div>
+                        <div>
+                            <h3>Sobre a atividade:</h3>
+                            <textarea id="about" required></textarea>
+                        </div>
+                    </div>
+                    <div>
+                        <button type="submit">Cadastrar atividade</button>
+                    </div>
+                </form>
+            </div>
+            <div class="hidden" id="formInvalid">
+                <p>Dados inválidos.</p>
+            </div>
+        <footer>
+            <p>Todos os direitos reservados a Vanderson.</p>
+        </footer>
+    <script src="./source/script.js"></script>         
+    </body> 
+</html>

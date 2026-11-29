@@ -1,0 +1,17 @@
+body {
+    background-color: #fff8e7;
+}
+
+header {
+    padding-top: 10px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#brand {
+    display: block;
+    max-width: 140px;
+    max-height: 140px;
+}
