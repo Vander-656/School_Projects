@@ -1,0 +1,2 @@
+A CRUD system designed to serve as a simple school planner. I'm currently in the final part of my second year of *Ensino Médio Integrado* (Integrated High School).
+It may receive some upgrades, but for now, hold on till May.
