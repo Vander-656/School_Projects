@@ -3,14 +3,12 @@ const atv = JSON.parse(localStorage.getItem("dataJSON")) || [];
 const formAtv = document.querySelector("#formAtv");
 formAtv.addEventListener("submit", function(event) {
     event.preventDefault();
-    console.log("Evento submit executado!");
     createAtv();
 });
 
 const formInvalid = document.querySelector("#formInvalid");
 
 function createAtv(){
-    console.log("createAtv executada!");
     const formInputs = formAtv.querySelectorAll("input, select, textarea");
 
     const title = formAtv.querySelector("#title").value.trim();
@@ -42,8 +40,6 @@ function createAtv(){
     atv.push(data);
     localStorage.setItem("dataJSON", JSON.stringify(atv));
 
-    console.log("Dados salvos:", localStorage.getItem("dataJSON"));
-
     formInputs.forEach(element => {
         element.value = ""
     });
@@ -54,7 +50,6 @@ function createAtv(){
 const divAtv = document.querySelector("#showAtv");
 
 function showAtv(atv){
-    console.log("showAtv recebeu:", atv);
     divAtv.innerHTML = ""
     atv.forEach(data => {
         const cardShow = document.createElement("div");
